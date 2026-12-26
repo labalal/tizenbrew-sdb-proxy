@@ -1,11 +1,11 @@
 {
   "name": "tizenbrew-sdb-proxy",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "packageType": "app",
   "appName": "SDB Proxy",
   "appPath": "app/index.html",
   "keys": [],
-  "description": "TCP relay: TV LAN port 26102 -> 127.0.0.1:26101 (sdbd), so laptop sdb works while Host PC IP is 127.0.0.1",
+  "description": "TCP relay: TV LAN port 26102 -> 127.0.0.1:26101 (sdbd) for 192.168.29.92 only; lets laptop sdb work while Host PC IP is 127.0.0.1",
   "serviceFile": "service.js"
 }
